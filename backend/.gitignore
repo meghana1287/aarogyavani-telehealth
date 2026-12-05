@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Secrets
+.env
+
+# Database
+telehealth.db
+*.db
+*.sqlite3
+
+# Uploads / Test Data
+uploads/
+audio.wav
+
+# IDEs
+.vscode/
+.idea/

@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', 'Noto Sans Devanagari', 'Noto Sans Telugu', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Ensure Telugu text displays with proper line height and ligature support */
+:lang(tel), .lang-tel {
+  font-family: 'Noto Sans Telugu', system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+/* Ensure Hindi and Marathi text displays with proper line height and ligature support */
+:lang(hin), .lang-hin,
+:lang(mar), .lang-mar {
+  font-family: 'Noto Sans Devanagari', system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+/* Ensure Kannada text displays with proper line height and ligature support */
+:lang(kan), .lang-kan {
+  font-family: 'Noto Sans Kannada', system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+/* Smooth transitions for interactive elements */
+button, a, input, select, textarea {
+  transition: all 0.15s ease-in-out;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.dark body {
+  background-color: #020617;
+  color: #f8fafc;
+}

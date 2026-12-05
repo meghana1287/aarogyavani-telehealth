@@ -1,0 +1,25 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+sqlalchemy>=2.0.36
+alembic>=1.14.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+email-validator>=2.2.0
+pyjwt>=2.10.1
+bcrypt>=4.2.1
+python-dotenv>=1.0.1
+requests>=2.32.3
+httpx>=0.28.1
+pytest>=8.3.4
+
+# --- Added: these were imported by the code but missing from this list ---
+python-multipart>=0.0.9      # needed for file uploads and form data
+SpeechRecognition>=3.10.0    # voice to text
+pydub>=0.25.1                # audio conversion (also needs ffmpeg installed)
+audioop-lts>=0.2.1; python_version >= "3.13"   # pydub needs this on Python 3.13+
+gTTS>=2.5.0                  # text to voice
+pandas>=2.2.0                # medical knowledge base (CSV files)
+google-genai>=1.0.0          # Gemini chatbot
+
+# --- Added: PostgreSQL driver for the production database ---
+psycopg[binary]>=3.2.0

@@ -1,0 +1,37 @@
+# Secrets - NEVER upload these
+.env
+.env.*
+!.env.example
+
+# Dependencies and virtual environments
+node_modules/
+venv/
+.venv/
+env/
+ENV/
+
+# Python junk
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build output
+dist/
+build/
+
+# Local databases and uploaded user files
+*.db
+*.sqlite3
+backend/storage/reports/*
+backend/storage/speech/*
+backend/uploads/
+
+# Logs and big generated listings
+*.log
+files_list.txt
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
