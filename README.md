@@ -1,7 +1,5 @@
 # AarogyaVani - Multilingual Telehealth Platform
 
-> **⚠️ IMPORTANT DISCLAIMER:**  
-> This application is a prototype built for educational and demonstration purposes only (e.g., college demonstrations). **It is NOT clinically certified, and it MUST NOT be used for real patient treatment, medical diagnosis, or emergency triage.** All medical information, analyses, and chatbot responses provided by this application are synthetic and illustrative. Always consult a qualified healthcare professional in real-life scenarios.
 
 AarogyaVani is a full-stack, role-based telehealth platform designed to bridge language barriers in healthcare. It features separate dashboards for Patients and Doctors, multilingual support (English, Telugu, Hindi), AI-assisted symptom analysis, an intelligent chatbot, and an independent deterministic emergency warning layer.
 
@@ -180,19 +178,3 @@ To create a backup:
    ```
 To restore a backup, rename `telehealth_backup.db` back to `telehealth.db`.
 
----
-
-## 🛡️ Project Limitations
-
-* **Medical Disclaimer:** The Symptom ML model is trained on a tiny, synthetic dataset and cannot diagnose real medical conditions.
-* **Deterministic Emergency Screener:** The emergency warning layer uses exact string matching. It is blind to context (e.g., "I am not having a heart attack" will trigger the emergency warning because "heart attack" is present). This is an intentional fail-safe limitation.
-* **SQLite Concurrency:** SQLite is excellent for local demonstrations but will lock the database under heavy concurrent write loads.
-* **File Storage:** Medical report uploads are currently stored on the local disk. They are completely synthetic.
-
-## 🔮 Future Improvements
-
-1. **Database Migration:** Migrate from SQLite to PostgreSQL for production-ready concurrency and scaling.
-2. **Cloud Storage Integration:** Integrate Google Cloud Storage (GCS) or AWS S3 for secure, encrypted medical report storage.
-3. **Advanced ML Pipeline:** Replace the TF-IDF Random Forest model with a medically fine-tuned, robust NLP model (like Med-PaLM) once clinical safety compliance is achieved.
-4. **WebRTC Video Calls:** Integrate real-time peer-to-peer video consultations between Patients and Doctors directly within the dashboards.
-5. **Real-time Notifications:** Add WebSocket integrations to push instant appointment status updates and chat messages.
